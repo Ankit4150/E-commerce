@@ -1,9 +1,11 @@
  import Summaryapi from '../common';
   import { toast } from 'react-toastify';
 
+
 const addToCart=async(e,id)=>{
    e?.stopPropagation();
     e?.preventDefault();
+   
 
  const response=await fetch(Summaryapi.addToCartProduct.url,{
     method:Summaryapi.addToCartProduct.method,
@@ -22,6 +24,7 @@ const addToCart=async(e,id)=>{
 
  if(responseData.success){
     toast.success(responseData.message)
+    
  }
 
   if(responseData.error){

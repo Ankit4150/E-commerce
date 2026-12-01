@@ -12,7 +12,7 @@ export default function SignUp() {
      const [showPassword,setShowPassword]=useState(false);
      const [ showConfirmPassword,setshowConfirmPassword]=useState(false);
        const [data,setData]=useState({
-        email:"",
+        email:"",  
         password:"",
         name:"",
         confirmPassword:"",
@@ -73,11 +73,6 @@ export default function SignUp() {
             console.log("please check password and confirmpassword ");
            }
       }
-
-
-
-
-
 
 
   return (

@@ -9,7 +9,7 @@ import DisplayImage from './DisplayImage';
  import Summaryapi from '../common';
 import { toast } from 'react-toastify';
 
-export default function AdminEditProduct({onClose,productData,fetchdata}) {
+export default function AdminEditProduct({onClose,productData,fetchdata}) {      
 
    const [data,setData]=useState({
     ...productData,

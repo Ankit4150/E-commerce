@@ -59,7 +59,7 @@ export default function Header() {
     <header className='h-16  shadow-sm bg-white  fixed w-full z-40'>
     <div className='container mx-auto flex items-center px-4 justify-between'>
       <div>
-         <Link to={"/"}> <Logo w={90} h={50}/></Link>
+         <Link to={"/"}> <Logo w={70} h={56}/></Link>
       </div>
 
     <div className='flex items-center w-full justify-between max-w-sm  border rounded-full focus-within:shadow pl-1'>

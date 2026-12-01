@@ -55,6 +55,13 @@
 }
 
 /**scrollbar hidden****/
-.scrollbar-none::-webkit-scrollbar{
-    display: none;
+/**scrollbar hidden****/
+.scrollbar-none,
+.Scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar,
+.Scrollbar-none::-webkit-scrollbar {
+  display: none;
 }

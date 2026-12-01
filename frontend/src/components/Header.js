@@ -56,17 +56,17 @@ export default function Header() {
 
 
   return (
-    <header className='h-16  shadow-sm bg-white  fixed w-full z-40'>
-    <div className='container mx-auto flex items-center px-4 justify-between'>
-      <div>
-         <Link to={"/"}> <Logo w={70} h={56}/></Link>
-      </div>
+  <header className='h-16 shadow-sm bg-white fixed w-full z-40'>
+<div className='container mx-auto h-full flex items-center px-2 md:px-4 gap-2 md:gap-4 justify-between'>
+      <div className='shrink-0'>
+   <Link to={"/"}> <Logo w={70} h={56}/></Link>
+</div>
 
-    <div className='flex items-center w-full justify-between max-w-sm  border rounded-full focus-within:shadow pl-1'>
-      <input type='text' placeholder='search product here ..'  className='w-full outline-none' onChange={handleSearch}/>
+   <div className='flex items-center flex-1 min-w-0 max-w-sm border rounded-full focus-within:shadow pl-2'>
+  <input type='text' placeholder='search product here ..' className='w-full min-w-0 text-sm md:text-base outline-none' onChange={handleSearch}/>
       <div className='text-lg min-w-[50px] h-8  bg-red-600  flex items-center justify-center rounded-r-full text-white'> <GrSearch /></div>
     </div>
-    <div className='flex items-center  gap-7'>
+   <div className='flex items-center gap-3 md:gap-7 shrink-0'>
 
 
     <div className='relative  flex justify-center  '>
@@ -92,11 +92,11 @@ export default function Header() {
             <nav>
 
               {
-                user?.role ==  ROLE.ADMIN &&(
-                      <Link to={"/admin-panel/all-products"} className='whitespace-nowrap hidden md:block  hover:bg-slate-100 p-2' onClick={()=>SetMenuDisplay(prev=>!prev) }> Admin Panel</Link>
-                )
-              }
-                <Link to={'/order'} className='whitespace-nowrap hidden md:block  hover:bg-slate-100 p-2' onClick={()=>SetMenuDisplay(prev=>!prev) }>Order</Link>
+  user?.role == ROLE.ADMIN && (
+    <Link to={"/admin-panel/all-products"} className='whitespace-nowrap block hover:bg-slate-100 p-2' onClick={()=>SetMenuDisplay(prev=>!prev) }> Admin Panel</Link>
+  )
+}
+<Link to={'/order'} className='whitespace-nowrap block hover:bg-slate-100 p-2' onClick={()=>SetMenuDisplay(prev=>!prev) }>Order</Link>
             </nav>
          </div>
         )

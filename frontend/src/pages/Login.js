@@ -111,13 +111,13 @@ export default function Login() {
                     </div>
                 </div>
             </div>
-                   <Link to={"/forgot-password"} className="block w-fit ml-auto hover:underline  hover:text-red-500">forgot password ?</Link>
-            <button className='bg-red-600 hover:bg-red-700 text-white px-6 py-2 w-full max-w-[115px] rounded-full hover:scale-110 transition-all mx-auto block mt-4'>Login</button>
+                   <Link to={"/forgot-password"} className="block w-fit ml-auto hover:underline  hover:text-brand-orange">forgot password ?</Link>
+            <button className='bg-brand-orange hover:bg-brand-orange-dark text-white px-6 py-2 w-full max-w-[115px] rounded-full hover:scale-110 transition-all mx-auto block mt-4'>Login</button>
 
 
             </form>
            
-               <p className='mt-4'> Don't have account ? <Link to={"/sign-up"} className='text-red-600  hover:text-red-700  hover:underline'>Sign up </Link></p>
+               <p className='mt-4'> Don't have account ? <Link to={"/sign-up"} className='text-brand-orange  hover:text-brand-orange  hover:underline'>Sign up </Link></p>
             </div>
         </div>
     </saction>

@@ -187,11 +187,11 @@ export default function Cart() {
                           <h2 className=' text-lg lg:text-2xl  text-ellipsis line-clamp-1 ' >
                               {product?.productId?.productName}</h2>
                             <p className='capitlize text-slate-500'>  {product?.productId?.category}</p>
-                            <p className=' text-red-500  font-medium text-lg'> { displayINRcurrency(product?.productId?.sellingPrice)}</p>
+                            <p className=' text-brand-orange  font-medium text-lg'> { displayINRcurrency(product?.productId?.sellingPrice)}</p>
                             <div className='flex items-center gap-3 mt-1'>
-                              <button className=' border border-red-600 text-red-600   hover:bg-red-600  hover:text-white w-6 h-6 flex justify-center items-center rounded'onClick={()=>descreaseQty(product?._id,product?.quantity)}>-</button>
+                              <button className=' border border-brand-orange text-brand-orange   hover:bg-brand-orange  hover:text-white w-6 h-6 flex justify-center items-center rounded'onClick={()=>descreaseQty(product?._id,product?.quantity)}>-</button>
                               <span>{product?.quantity}</span>
-                               <button className=' border border-red-600 text-red-600 w-6 h-6  hover:bg-red-600  hover:text-white flex justify-center items-center rounded'onClick={()=>increaseQty(product?._id,product?.quantity)}>+</button>
+                               <button className=' border border-brand-orange text-brand-orange w-6 h-6  hover:bg-brand-orange  hover:text-white flex justify-center items-center rounded'onClick={()=>increaseQty(product?._id,product?.quantity)}>+</button>
                             </div>
                           </div>
                          </div>
@@ -215,7 +215,7 @@ export default function Cart() {
             </div>
             ):(
                <div className='h-36 bg-slate-200'>
-                <h2 className='text-white bg-red-600 px-4 py-1'> Summary</h2>
+                <h2 className='text-white bg-brand-navy px-4 py-1'> Summary</h2>
                 <div className='flex items-center justify-between px-4  gap-2 font-medium text-lg text-slate-600 '> 
                   <p>Quantity</p>
                   <p>{toatalQTY}</p>
@@ -224,7 +224,7 @@ export default function Cart() {
                      <p> Total Price</p>
                     <p>{displayINRcurrency(totalPrice)}</p>
                     </div>
-                    <button className='bg-blue-600 p-2 text-white w-full' onClick={paymentHandle}> Payment</button>
+                    <button className='bg-brand-navy p-2 text-white w-full' onClick={paymentHandle}> Payment</button>
              
             </div>
             )

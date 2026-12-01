@@ -139,8 +139,8 @@ export default function PasswordForm({email}) {
             </div>
                    
             <div className='flex'>
-                       <button className='bg-blue-600 hover:bg-blue-700 text-white font-sm  px-1 py-1 w-38 max-w-[255px] rounded-full hover:scale-110 transition-all  block mt-2'>Change password </button>
-               <Link to="/login"> <button className='bg-red-600 hover:bg-red-700 text-white px-4 py-1 w-full max-w-[255px] rounded-full hover:scale-110 transition-all mx-auto block mt-4'>Back</button></Link>   
+                       <button className='bg-brand-navy hover:bg-brand-navy-dark text-white font-sm  px-1 py-1 w-38 max-w-[255px] rounded-full hover:scale-110 transition-all  block mt-2'>Change password </button>
+               <Link to="/login"> <button className='bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-1 w-full max-w-[255px] rounded-full hover:scale-110 transition-all mx-auto block mt-4'>Back</button></Link>   
                  </div>
 
 

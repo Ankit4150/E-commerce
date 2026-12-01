@@ -52,7 +52,7 @@ const OrderPage=()=>{
                    <div >
                     <div className='font-medium text-lg text-ellipsis line-clamp-1'> {product.name}</div>
                    <div  className='flex items-center gap-5 mt-1'>
-                   <div className='text-lg text-red-500'>{displayINRcurrency(product.price)}</div>
+                   <div className='text-lg text-brand-orange'>{displayINRcurrency(product.price)}</div>
                    <p>Quantity:{product.Quantity}</p>
                       </div>
                     </div>

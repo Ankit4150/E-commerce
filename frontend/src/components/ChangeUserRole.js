@@ -78,7 +78,7 @@ import { toast } from 'react-toastify';
 
          </div>
        
-       <button className='w-fit  mx-auto block  py-1  px-3  rounded-full bg-red-600 text-white hover:bg-red-700' onClick={ updateUserRole}>Change Role </button>
+       <button className='w-fit  mx-auto block  py-1  px-3  rounded-full bg-brand-orange text-white hover:bg-brand-orange-dark' onClick={ updateUserRole}>Change Role </button>
 
         </div>
 

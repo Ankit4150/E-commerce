@@ -182,12 +182,12 @@ export default function SignUp() {
 
 
                   
-            <button className='bg-red-600 hover:bg-red-700 text-white px-6 py-2 w-full max-w-[115px] rounded-full hover:scale-110 transition-all mx-auto block mt-4'>Sign up</button>
+            <button className='bg-brand-orange hover:bg-brand-orange-dark text-white px-6 py-2 w-full max-w-[115px] rounded-full hover:scale-110 transition-all mx-auto block mt-4'>Sign up</button>
 
 
             </form>
            
-               <p className='mt-4'> you have account ? <Link to={"/login"} className='text-red-600  hover:text-red-700  hover:underline'>Login </Link></p>
+               <p className='mt-4'> you have account ? <Link to={"/login"} className='text-brand-orange  hover:text-brand-orange  hover:underline'>Login </Link></p>
             </div>
         </div>
     </saction>

@@ -231,13 +231,13 @@ export default function ProductDetails() {
                <p className='bg-slate-200  rounded-full inline-block  animate-pulse h-6 w-full lg:h-8'></p>
                <h2 className='text-2xl lg:text-4xl font-medium animate-pulse h-6  lg:h-8 w-full bg-slate-200 rounded-full'></h2>
                  <p className='capitalize text-slate-400 animate-pulse bg-slate-200   lg:h-8 h-6 w-full rounded-full'> </p>
-                 <div className=' text-red-600 bg-slate-200 items-center  h-6   lg:h-8 animate-pulse  gap-1 flex w-full'>
+                 <div className=' text-brand-orange bg-slate-200 items-center  h-6   lg:h-8 animate-pulse  gap-1 flex w-full'>
                  
                  </div>
                  
                 
                    <div className='flex items-center gap-2 text-2xl lg:text-3xl my-1 font-medium h-6 animate-pulse w-full  lg:h-8'>
-                    <p className='text-red-600 bg-slate-200 w-full  lg:h-8'></p>
+                    <p className='text-brand-orange bg-slate-200 w-full  lg:h-8'></p>
                       <p className='text-slate-400 line-through bg-slate-200 w-full  lg:h-8'></p>
                    </div>
                    <div className='flex items-center  gap-3 my-2  lg:h-8'>
@@ -253,10 +253,10 @@ export default function ProductDetails() {
                   </div>
                 ):(
                     <div className='flex flex-col gap-1'>
-               <p className='bg-red-200 text-red-600 px-2 rounded-full inline-block w-fit'>{data?.brandName}</p>
+               <p className='bg-brand-light text-brand-orange px-2 rounded-full inline-block w-fit'>{data?.brandName}</p>
                <h2 className='text-2xl lg:text-4xl font-medium'>{data?.productName}</h2>
                  <p className='capitalize text-slate-400'> {data?.category}</p>
-                 <div className='text-red-500 items-center  gap-1 flex'>
+                 <div className='text-brand-orange items-center  gap-1 flex'>
                   <FaStar/>
                    <FaStar/>
                     <FaStar/>
@@ -266,12 +266,12 @@ export default function ProductDetails() {
                  
                 
                    <div className='flex items-center gap-2 text-2xl lg:text-3xl my-1 font-medium'>
-                    <p className='text-red-600'>{displayINRcurrency(data?.sellingPrice)}</p>
+                    <p className='text-brand-orange'>{displayINRcurrency(data?.sellingPrice)}</p>
                       <p className='text-slate-400 line-through'>{displayINRcurrency(data?.price)}</p>
                    </div>
                    <div className='flex items-center  gap-3 my-2'>
-                    <button className=' border-2 border-red-600 rounded  px-3 py-1  min-w-[100px] text-red-600 font-medium hover:bg-red-600 hover:text-white'>Buy</button>
-                    <button   className=' border-2 border-red-600 rounded  px-3 py-1  min-w-[100px]   text-red-600 font-medium hover:bg-red-600 hover:text-white'>Add To Cart</button>
+                    <button className=' border-2 border-brand-orange rounded  px-3 py-1  min-w-[100px] text-brand-orange font-medium hover:bg-brand-orange hover:text-white'>Buy</button>
+                    <button   className=' border-2 border-brand-orange rounded  px-3 py-1  min-w-[100px]   text-brand-orange font-medium hover:bg-brand-orange hover:text-white'>Add To Cart</button>
                    </div>
 
                    <div>
@@ -282,9 +282,9 @@ export default function ProductDetails() {
                     
                      <div  className=''>
                       <form className='flex flex-col' onSubmit={reviewhandler}>
-                      <label for="comments " className='font-bold  text-red-600'>comments  </label>
+                      <label for="comments " className='font-bold  text-brand-orange'>comments  </label>
                       <textarea name='review' type="text" placeholder='write somethings'id='comment '
-                       className='w-[300px] h-[100px] border-2 hover:border-blue-400 
+                       className='w-[300px] h-[100px] border-2 hover:border-brand-navy 
                        transition duration-300 rounded-md p-2 focus:outline-none ' value={review}
                        onChange={reviewonchange}
                         ></textarea>

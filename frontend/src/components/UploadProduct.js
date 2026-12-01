@@ -102,7 +102,7 @@ export const UploadProduct = ({onClose,featchData}) => {
          <div  className='flex justify-between items-center p-3'>
          <h2 className='font-bold text-lg'>UploadProduct</h2> 
 
-        <div   className='w-fit ml-auto hover:text-red-600 text-2xl cursor-pointer' onClick={onClose}> 
+        <div   className='w-fit ml-auto hover:text-brand-orange text-2xl cursor-pointer' onClick={onClose}> 
       <IoMdClose  />
           </div> 
          </div>
@@ -219,7 +219,7 @@ export const UploadProduct = ({onClose,featchData}) => {
                        ></textarea>
 
 
-                 <button  className='px-3 py-2  bg-red-600  text-white mb-10 hover:bg-red-700'>Upload Product</button>
+                 <button  className='px-3 py-2  bg-brand-orange  text-white mb-10 hover:bg-brand-orange-dark'>Upload Product</button>
 
            </form>
 

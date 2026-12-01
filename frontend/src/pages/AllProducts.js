@@ -36,7 +36,7 @@ const fetchAllProduct=async()=>{
 
      <div className="bg-white py-2 px-4 flex justify-between items-center ">
        <h2 className="font-bold text-lg"> All Product</h2>
-       <button className="border-2 border-red-600 text-red-600 rounded-full py-1 px-3 hover:bg-red-600 transition-all hover:text-white" onClick={()=>setOpenUploadProduct(true)}>Upload Product</button>
+       <button className="border-2 border-brand-orange text-brand-orange rounded-full py-1 px-3 hover:bg-brand-orange transition-all hover:text-white" onClick={()=>setOpenUploadProduct(true)}>Upload Product</button>
       </div> 
        {/*this is upload produt*/}
 

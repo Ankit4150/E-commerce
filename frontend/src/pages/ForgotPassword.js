@@ -82,8 +82,8 @@ const navigate=useNavigate();
                 </div>
             </div>   
                  <div className='flex'>
-                       <button className='bg-blue-600 hover:bg-blue-700 text-white px-4 py-1 w-full max-w-[115px] rounded-full hover:scale-110 transition-all mx-auto block mt-4'>Send OTP</button>
-                   <button className='bg-red-600 hover:bg-red-700 text-white px-4 py-1 w-full max-w-[115px] rounded-full hover:scale-110 transition-all mx-auto block mt-4'>Back</button>
+                       <button className='bg-brand-navy hover:bg-brand-navy-dark text-white px-4 py-1 w-full max-w-[115px] rounded-full hover:scale-110 transition-all mx-auto block mt-4'>Send OTP</button>
+                   <button className='bg-brand-orange hover:bg-brand-orange-dark text-white px-4 py-1 w-full max-w-[115px] rounded-full hover:scale-110 transition-all mx-auto block mt-4'>Back</button>
                  </div>
             </form>
             ):<PasswordForm email={data.email}/>

@@ -64,7 +64,7 @@ export default function Header() {
 
    <div className='flex items-center flex-1 min-w-0 max-w-sm border rounded-full focus-within:shadow pl-2'>
   <input type='text' placeholder='search product here ..' className='w-full min-w-0 text-sm md:text-base outline-none' onChange={handleSearch}/>
-      <div className='text-lg min-w-[50px] h-8  bg-red-600  flex items-center justify-center rounded-r-full text-white'> <GrSearch /></div>
+      <div className='text-lg min-w-[50px] h-8  bg-brand-orange  flex items-center justify-center rounded-r-full text-white'> <GrSearch /></div>
     </div>
    <div className='flex items-center gap-3 md:gap-7 shrink-0'>
 
@@ -109,7 +109,7 @@ export default function Header() {
                      <Link to={"/cart"} className='text-2xl  relative'>
                      <span> <FaShoppingCart/></span> 
 
-                 <div  className='bg-red-600 text-white w-5 h-5 rounded-full p-1 flex items-center justify-center absolute -top-2 -right-3'>
+                 <div  className='bg-brand-orange text-white w-5 h-5 rounded-full p-1 flex items-center justify-center absolute -top-2 -right-3'>
                  <p className='text-sm'>{context.cartProductCount}</p>
                 </div> 
                </Link>
@@ -122,8 +122,8 @@ export default function Header() {
       <div>
         {
           user?._id ?(
-            <button onClick={handleLogout} className='px-3 py-1 rounded-full bg-red-600 text-white hover:bg-red-700' >Logout</button>
-          ): (<Link  to={"login"}className='px-3 py-1 rounded-full bg-red-600 text-white hover:bg-red-700'>Login</Link>)
+            <button onClick={handleLogout} className='px-3 py-1 rounded-full bg-brand-orange text-white hover:bg-brand-orange-dark' >Logout</button>
+          ): (<Link  to={"login"}className='px-3 py-1 rounded-full bg-brand-orange text-white hover:bg-brand-orange-dark'>Login</Link>)
         }
        
       </div>

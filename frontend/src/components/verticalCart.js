@@ -40,7 +40,7 @@ export default function VerticalCart({loading ,data=[]}) {
            </h2 >
             <p className='capitalize  text-slate-500  py-2 bg-slate-200 animate-pulse p-1 rounded-full'> </p>
            <div className='flex gap-3'>
-           <p className='text-red-600 font-medium  py-2  bg-slate-200 animate-pulse p-1 rounded-full w-full '></p>
+           <p className='text-brand-orange font-medium  py-2  bg-slate-200 animate-pulse p-1 rounded-full w-full '></p>
            <p className='text-slate-500 line-through  py-2  bg-slate-200 animate-pulse p-1 rounded-full w-full '></p>
             </div>
 
@@ -66,11 +66,11 @@ export default function VerticalCart({loading ,data=[]}) {
             {product?.productName}</h2 >
             <p className='capitalize  text-slate-500'> {product?.category }</p>
            <div className='flex gap-3'>
-           <p className='text-red-600 font-medium'>{displayINRcurrency( product?.sellingPrice)}</p>
+           <p className='text-brand-orange font-medium'>{displayINRcurrency( product?.sellingPrice)}</p>
            <p className='text-slate-500 line-through'>{displayINRcurrency(product?.price) }</p>
             </div>
 
-              <button className='bg-red-600 hover:bg-red-700 text-white px-3 py-0.5 text-sm rounded-full'  onClick={(e)=>handleAddToCart(e,product?._id)}>Add to Cart</button>
+              <button className='bg-brand-orange hover:bg-brand-orange-dark text-white px-3 py-0.5 text-sm rounded-full'  onClick={(e)=>handleAddToCart(e,product?._id)}>Add to Cart</button>
          </div>
 
 

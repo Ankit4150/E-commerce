@@ -33,6 +33,7 @@ const endpointSecret = process.env.STRIPT_ENDPOINT_WEBHOOK_SECRET_KEY;
 
 
 const webhooks=async(request,response)=>{
+   console.log("🔥 Webhook route hit hua");
      const signature = request.headers['stripe-signature'];
      const payloadString=JSON.stringify( request.body);
      
@@ -45,18 +46,17 @@ const webhooks=async(request,response)=>{
 
     let event;
      try {
-      event = stripe.webhooks.constructEvent(payloadString , header, endpointSecret
-      );
+      event = stripe.webhooks.constructEvent(payloadString , header, endpointSecret);
     } catch (err) {
       console.log(` Webhook signature verification failed.`, err.message);
       return response.sendStatus(400);
     }
 
     switch (event.type) {
-    //   case "checkout.session.completed":
-    //     const paymentIntent = event.data.object;
-    //     console.log("✅ PaymentIntent succeeded:", paymentIntent.id);
-    //     break;
+      case "checkout.session.completed":
+        const paymentIntent = event.data.object;
+        console.log("✅ PaymentIntent succeeded:", paymentIntent.id);
+        break;
 
       case "checkout.session.completed":
         const session = event.data.object;

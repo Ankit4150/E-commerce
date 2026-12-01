@@ -29,10 +29,7 @@ async function authToken(req,res,next) {
 
 
             });
-            
-
-       
-    }catch(err){
+             }catch(err){
            res.status(400).json({
             message:err.message,
             error:true,

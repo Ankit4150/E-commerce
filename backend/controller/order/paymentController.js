@@ -48,11 +48,12 @@
                   quantity:item.quantity
             }
           }),
-          success_url:"http://localhost:3000/success",
-          cancel_url:"http://localhost:3000/cancel"
+        success_url: `${process.env.FRONTEND_URL}/success`,
+cancel_url: `${process.env.FRONTEND_URL}/cancel`
       }
     
    const session = await stripe.checkout.sessions.create(params);
+   console.log( "session", session)
      res.status(303).json(session);
 
   }catch(err){

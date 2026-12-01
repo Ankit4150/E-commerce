@@ -6,11 +6,11 @@ async function reviewDelete(req,res){
 
 
     const {reviewId,userid}=req.body;
-
+    const userId = req.userId; 
 
 
     console.log("review id " ,req.body)
-     const detetereview=await  revieModel.findOneAndDelete({_id:reviewId,userId:userid});
+     const detetereview=await  revieModel.findOneAndDelete({$and:[{_id:reviewId},{userId:userId}]});
      console.log("dalete review",detetereview)
        if(!detetereview){
        return  res.json({

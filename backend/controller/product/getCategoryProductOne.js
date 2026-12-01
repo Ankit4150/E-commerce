@@ -7,7 +7,7 @@ const getCategoryProduct=async(req,res)=>{
 
         const productCategory=await productModule.distinct("category");
 
-        console.log("category" ,productCategory);
+       // console.log("category" ,productCategory);
 
    const productByCategory=[];
 

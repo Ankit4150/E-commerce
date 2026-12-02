@@ -1,46 +1,49 @@
-# E-Commerce MERN Project
+# E-Commerce Web Application (MERN Stack)
 
-## Project Description
-This is a full-stack **E-Commerce application** built using the MERN stack (MongoDB, Express.js, React.js, Node.js).  
-Users can browse products, add items to the cart, make payments, and admins can manage products and orders.  
+ ### Live Project   ==  https://rameshinterprises-beta.vercel.app/
+ admin id ,password =ankit@gamil.com
+jekendra@123
+  
 
-The application features user authentication, responsive design, and real-time notifications.
+### Project Description
 
----
+Developed a full-stack E-Commerce web application using the MERN stack (MongoDB, Express.js, React.js, and Node.js). The application allows users to browse products, search for items, view product details, manage their shopping cart, and make secure online payments using Stripe. It also includes an Admin Panel where administrators can manage products and orders. The application provides secure user authentication, role-based access control, responsive design, and notifications for different user actions.
 
-## Features
-- **User Authentication:** Sign up and login with JWT authentication
-- **Product Management:** Browse, search, and filter products
-- **Shopping Cart:** Add/remove products and update quantity
-- **Admin Panel:** Add, update, or delete products (Admin only)
-- **Notifications:** Alerts for success, errors, and other actions
-- **Responsive Design:** Works on desktop and mobile
+### Key Features
 
----
+- **User Authentication:** Secure signup and login using JWT authentication and password hashing with bcrypt.
+- **Product Management:** Browse, search, filter, and view detailed product information.
+- **Shopping Cart:** Add and remove products, update quantities, and manage cart items.
+- **Admin Panel:** Admin users can add, update, and delete products and manage orders.
+- **Payment Integration:** Integrated Stripe for secure online payments.
+- **Email Integration:** Used Nodemailer to send emails.
+- **Notifications:** Implemented success and error notifications using React Toastify.
+- **Responsive Design:** Created a responsive interface for desktop and mobile devices.
 
-## Technologies Used
+### Technologies Used
 
-### Frontend
-- **React.js** (v19)  
-- **React Router Dom** for routing  
-- **Redux & Redux Toolkit** for state management  
-- **Tailwind CSS** for styling  
-- **React Toastify** for notifications  
-- **React Icons** for icons  
+**Frontend:**
+- React.js 19
+- React Router DOM
+- Redux Toolkit
+- Tailwind CSS
+- React Toastify
+- React Icons
 
+**Backend:**
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+- Bcrypt.js
+- Stripe API
+- Nodemailer
+- CORS
+- Cookie-parser
+- dotenv
 
-### Backend
-- **Node.js** & **Express.js** for server  
-- **MongoDB** & **Mongoose** for database  
-- **JWT** for authentication  
-- **Bcrypt.js** for password hashing  
-- **Stripe** for payment integration  
-- **Nodemailer** for sending emails  
-- **Cors** for cross-origin requests  
-- **Cookie-parser** for handling cookies  
-- **Dotenv** for environment variables  
+### Live Project
 
----
-
-## Project Structure
+**Live Demo:** https://rameshinterprises-beta.vercel.app/
 
